@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ouvrir un fichier Procreate sur PC Windows – gratuit, sans iPad</title>
+<meta name="description" content="Windows n’a pas d’application pour les fichiers .procreate. Déposez le fichier sur cette page : PSD avec calques, PNG ou fichier Krita. Gratuit, rien n’est envoyé.">
+<link rel="canonical" href="https://arvtekearn.github.io/procreate-convert/fr/ouvrir-fichier-procreate-sur-pc/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/procreate-convert/open-procreate-file-on-windows/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/procreate-convert/fr/ouvrir-fichier-procreate-sur-pc/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/procreate-convert/de/procreate-datei-oeffnen-windows/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/procreate-convert/it/aprire-file-procreate-su-pc/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/procreate-convert/nl/procreate-bestand-openen-op-pc/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/procreate-convert/open-procreate-file-on-windows/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv canvas, .pv img { width: 100%; height: 280px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
+  progress { width: 100%; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="../../fr/"><strong>Procreate → PSD</strong></a>
+    <nav><a href="../../open-procreate-file-on-windows/" hreflang="en">EN</a> <a href="../../fr/ouvrir-fichier-procreate-sur-pc/" aria-current="page" hreflang="fr">FR</a> <a href="../../de/procreate-datei-oeffnen-windows/" hreflang="de">DE</a> <a href="../../it/aprire-file-procreate-su-pc/" hreflang="it">IT</a> <a href="../../nl/procreate-bestand-openen-op-pc/" hreflang="nl">NL</a></nav>
+  </header>
+  <h1>Ouvrir un fichier Procreate sur PC</h1>
+  <p class="lead">Procreate ne fonctionne que sur iPad et Windows ne sait pas ouvrir les fichiers .procreate. Déposez le fichier ci-dessous : vous voyez l’image et ses calques, et vous la téléchargez en PSD avec calques, en PNG ou JPG, ou en ORA pour Krita et GIMP.</p>
+  <div id="drop">
+    <p><strong>Déposez vos fichiers .procreate ici</strong></p>
+    <p class="small">ou</p>
+    <label class="btn">Choisir des fichiers<input id="pick" type="file" accept=".procreate" multiple hidden></label>
+    <p class="small">Vos fichiers ne quittent jamais votre ordinateur : la conversion se fait dans votre navigateur.</p>
+  </div>
+  <div id="files"></div>
+  <h2>Ouvrir un .procreate sur un PC Windows, étape par étape</h2>
+  <ol><li>Copiez le fichier .procreate sur le PC (câble USB, Google Drive, OneDrive, Dropbox ou e-mail). Sur l’iPad, dans la galerie Procreate : Sélectionner, cochez l’illustration, Partager, puis Procreate.</li><li>Ouvrez cette page dans Chrome, Edge ou Firefox sur le PC et déposez le fichier dans le cadre ci-dessus.</li><li>Téléchargez le PSD pour garder les calques (Photoshop, Affinity, Clip Studio Paint, Krita, GIMP, Photopea) ou le PNG pour une image à plat.</li><li>Pourquoi Windows ne l’ouvre pas : un .procreate est une archive zip où le dessin est découpé en tuiles compressées. Le renommer en .zip ne montre qu’un petit aperçu, pas l’image complète.</li></ol>
+  <h2>Questions</h2>
+  <details><summary>Comment ouvrir un fichier .procreate sur PC, Mac ou Android ?</summary><p>Un fichier .procreate est une archive zip où la toile est découpée en tuiles compressées : seul Procreate sait le lire. Cette page le décode dans votre navigateur et vous donne des fichiers standard : un PSD avec calques que Photoshop, Affinity Photo, Clip Studio Paint, Krita, GIMP et Photopea ouvrent, ou un PNG.</p></details>
+  <details><summary>C’est vraiment gratuit ? Y a-t-il une limite de taille ?</summary><p>Oui, gratuit, en pleine résolution, sans filigrane ni inscription. La seule limite est la mémoire de votre ordinateur : les très grandes toiles avec beaucoup de calques passent mieux dans un navigateur d’ordinateur.</p></details>
+  <details><summary>Qu’est-ce qui est conservé dans le PSD ?</summary><p>Les noms et l’ordre des calques, les groupes (ouverts ou fermés), la visibilité, l’opacité, les modes de fusion, les masques d’écrêtage, le verrouillage alpha, les masques de calque et la couleur de fond comme calque à part. Le profil colorimétrique (par exemple Display P3) est inclus. Non conservé : le texte reste en pixels, les réglages déjà appliqués restent appliqués. Les modes de fusion de Procreate deviennent ceux de Photoshop du même nom ; le rendu peut légèrement différer quand un mode est calculé autrement.</p></details>
+  <details><summary>Mes dessins sont-ils envoyés quelque part ?</summary><p>Non. Tout se passe dans votre navigateur, en JavaScript ; rien n’est envoyé à un serveur. Une fois la page chargée, la conversion marche même hors ligne.</p></details>
+  <details><summary>Quelles versions de Procreate sont prises en charge ?</summary><p>Les fichiers de Procreate 4 et 5 (anciennes tuiles .chunk) et des versions actuelles (tuiles LZ4). Les fichiers de Procreate Pocket ont le même format. Les animations Procreate Dreams (.dreams) ne sont pas prises en charge.</p></details>
+  <details><summary>Pourquoi mon image est-elle tournée ou inversée ?</summary><p>Elle ne devrait pas l’être : le convertisseur applique la rotation et le retournement de la toile enregistrés dans le fichier, pour que vous retrouviez l’image comme sur l’iPad. Si ce n’est pas le cas, signalez-le depuis la page du code source.</p></details>
+  <details><summary>Peut-on reconvertir un PSD en Procreate ?</summary><p>Procreate importe directement les fichiers PSD avec leurs calques : sur l’iPad, touchez Importer dans la galerie et choisissez le PSD.</p></details>
+  <footer><nav class="guides" aria-label="Guides"><strong>Guides:</strong> <a href="../../fr/">Convertisseur Procreate (tous les formats)</a> · <a href="../../fr/ouvrir-fichier-procreate-sur-pc/" aria-current="page">Ouvrir un fichier Procreate sur PC</a> · <a href="../../fr/ouvrir-fichier-procreate-sur-mac/">Ouvrir un fichier Procreate sur Mac</a> · <a href="../../fr/ouvrir-fichier-procreate-dans-photoshop/">Ouvrir un fichier Procreate dans Photoshop</a> · <a href="../../fr/ouvrir-fichier-procreate-dans-krita/">Ouvrir un fichier Procreate dans Krita</a></nav><p>Gratuit et open source. Sans lien avec Savage Interactive ; Procreate est leur marque. Connaissance du format issue de Silicate (MIT). <a href="https://github.com/ArvtekEarn/procreate-convert">Code source</a></p></footer>
+</main>
+<script>window.T = {"lang": "fr", "path": "fr/ouvrir-fichier-procreate-sur-pc/", "title": "Ouvrir un fichier Procreate sur PC Windows – gratuit, sans iPad", "desc": "Windows n’a pas d’application pour les fichiers .procreate. Déposez le fichier sur cette page : PSD avec calques, PNG ou fichier Krita. Gratuit, rien n’est envoyé.", "h1": "Ouvrir un fichier Procreate sur PC", "lead": "Procreate ne fonctionne que sur iPad et Windows ne sait pas ouvrir les fichiers .procreate. Déposez le fichier ci-dessous : vous voyez l’image et ses calques, et vous la téléchargez en PSD avec calques, en PNG ou JPG, ou en ORA pour Krita et GIMP.", "drop": "Déposez vos fichiers .procreate ici", "pick": "Choisir des fichiers", "private": "Vos fichiers ne quittent jamais votre ordinateur : la conversion se fait dans votre navigateur.", "working": "En cours…", "hidden": "masqué", "layers_n": "calques", "preview": "Aperçu enregistré dans le fichier", "layer_list": "Calques", "layered": "(avec calques)", "layers_zip": "Chaque calque en PNG (ZIP)", "err_bad": "Impossible de lire ce fichier. Est-ce bien un fichier .procreate de Procreate sur iPad ?", "err_mem": "Pas assez de mémoire dans ce navigateur pour une toile aussi grande. Essayez un navigateur d’ordinateur (Chrome, Edge, Firefox).", "how_h": "Ouvrir un .procreate sur un PC Windows, étape par étape", "how_1": "Sur l’iPad, partagez l’illustration au format « Procreate » (ou copiez le fichier .procreate depuis iCloud Drive, Dropbox ou Google Drive) vers votre ordinateur ou votre téléphone.", "how_2": "Déposez le fichier ici. Vous voyez la taille, les calques et l’aperçu enregistré dans le fichier.", "how_3": "Téléchargez ce qu’il vous faut : PSD pour Photoshop, Affinity, Clip Studio Paint ou Photopea ; ORA pour Krita ou GIMP ; PNG ou JPG pour imprimer ou publier ; ou tous les calques en PNG.", "faq_h": "Questions", "q1": "Comment ouvrir un fichier .procreate sur PC, Mac ou Android ?", "a1": "Un fichier .procreate est une archive zip où la toile est découpée en tuiles compressées : seul Procreate sait le lire. Cette page le décode dans votre navigateur et vous donne des fichiers standard : un PSD avec calques que Photoshop, Affinity Photo, Clip Studio Paint, Krita, GIMP et Photopea ouvrent, ou un PNG.", "q2": "C’est vraiment gratuit ? Y a-t-il une limite de taille ?", "a2": "Oui, gratuit, en pleine résolution, sans filigrane ni inscription. La seule limite est la mémoire de votre ordinateur : les très grandes toiles avec beaucoup de calques passent mieux dans un navigateur d’ordinateur.", "q3": "Qu’est-ce qui est conservé dans le PSD ?", "a3": "Les noms et l’ordre des calques, les groupes (ouverts ou fermés), la visibilité, l’opacité, les modes de fusion, les masques d’écrêtage, le verrouillage alpha, les masques de calque et la couleur de fond comme calque à part. Le profil colorimétrique (par exemple Display P3) est inclus. Non conservé : le texte reste en pixels, les réglages déjà appliqués restent appliqués. Les modes de fusion de Procreate deviennent ceux de Photoshop du même nom ; le rendu peut légèrement différer quand un mode est calculé autrement.", "q4": "Mes dessins sont-ils envoyés quelque part ?", "a4": "Non. Tout se passe dans votre navigateur, en JavaScript ; rien n’est envoyé à un serveur. Une fois la page chargée, la conversion marche même hors ligne.", "q5": "Quelles versions de Procreate sont prises en charge ?", "a5": "Les fichiers de Procreate 4 et 5 (anciennes tuiles .chunk) et des versions actuelles (tuiles LZ4). Les fichiers de Procreate Pocket ont le même format. Les animations Procreate Dreams (.dreams) ne sont pas prises en charge.", "q6": "Pourquoi mon image est-elle tournée ou inversée ?", "a6": "Elle ne devrait pas l’être : le convertisseur applique la rotation et le retournement de la toile enregistrés dans le fichier, pour que vous retrouviez l’image comme sur l’iPad. Si ce n’est pas le cas, signalez-le depuis la page du code source.", "q7": "Peut-on reconvertir un PSD en Procreate ?", "a7": "Procreate importe directement les fichiers PSD avec leurs calques : sur l’iPad, touchez Importer dans la galerie et choisissez le PSD.", "foot": "Gratuit et open source. Sans lien avec Savage Interactive ; Procreate est leur marque. Connaissance du format issue de Silicate (MIT).", "src": "Code source", "or": "ou", "home_path": "fr/"};</script>
+<script type="module" src="../../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ouvrir un fichier Procreate sur PC", "url": "https://arvtekearn.github.io/procreate-convert/fr/ouvrir-fichier-procreate-sur-pc/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "fr", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Windows n’a pas d’application pour les fichiers .procreate. Déposez le fichier sur cette page : PSD avec calques, PNG ou fichier Krita. Gratuit, rien n’est envoyé."}</script>
+</body>
+</html>
