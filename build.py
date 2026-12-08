@@ -48,7 +48,7 @@ for key, g in groups.items():
         rep = {'hreflang': alts, 'nav': nav, 'root': root, 'base_url': BASE, 'repo_url': REPO,
                'how_list': ''.join(f'<li>{esc(s)}</li>' for s in steps), 'guides': guides_html(l, root, d['path']),
                'strings': json.dumps(d, ensure_ascii=False).replace('</', '<\\/'), 'ldjson': json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')}
-        rep['home_path'] = d['home_path'] or ('' if root else './')
+        rep['home_href'] = (root + d['home_path']) or './'
         for k, v in d.items():
             if k not in rep: rep[k] = esc(v)
         out = tpl
