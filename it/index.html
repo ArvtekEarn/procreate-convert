@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convertire un file Procreate in PSD – aprire un .procreate su PC, Mac o Android, gratis</title>
+<meta name="description" content="Converti i file .procreate senza iPad: PSD con livelli per Photoshop, PNG, JPG, OpenRaster per Krita e GIMP, oppure ogni livello in PNG. Gratis, a piena risoluzione, nessun caricamento.">
+<link rel="canonical" href="https://arvtekearn.github.io/procreate-convert/it/">
+<link rel="alternate" hreflang="en" href="https://arvtekearn.github.io/procreate-convert/">
+<link rel="alternate" hreflang="fr" href="https://arvtekearn.github.io/procreate-convert/fr/">
+<link rel="alternate" hreflang="de" href="https://arvtekearn.github.io/procreate-convert/de/">
+<link rel="alternate" hreflang="it" href="https://arvtekearn.github.io/procreate-convert/it/">
+<link rel="alternate" hreflang="nl" href="https://arvtekearn.github.io/procreate-convert/nl/">
+<link rel="alternate" hreflang="x-default" href="https://arvtekearn.github.io/procreate-convert/">
+<style>
+  :root { --fg:#1d1d1f; --bg:#fff; --mute:#666; --line:#ddd; --acc:#c0392b; --ok:#1e8449; --warn:#b9770e; --card:#f7f7f8; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#eee; --bg:#151517; --mute:#aaa; --line:#333; --acc:#ff6b5b; --card:#1f1f22; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color:var(--fg); background:var(--bg); }
+  main { max-width: 820px; margin: 0 auto; padding: 20px 18px 60px; }
+  header { display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; }
+  header nav a { margin-left: 8px; color: var(--mute); text-decoration: none; font-size: .9rem; }
+  header nav a[aria-current] { color: var(--fg); font-weight: 600; }
+  h1 { font-size: 1.6rem; line-height:1.25; margin: 18px 0 6px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; }
+  p.lead { color: var(--mute); margin-top: 0; }
+  #drop { border: 2px dashed var(--line); border-radius: 14px; padding: 28px 18px; text-align: center; margin: 18px 0 8px; }
+  #drop.over { border-color: var(--acc); }
+  .btn { display:inline-block; background: var(--acc); color:#fff; border:0; border-radius: 10px; padding: 9px 15px; cursor:pointer; margin: 4px; font: inherit; text-decoration:none; }
+  .btn.alt { background: transparent; color: var(--acc); border: 1px solid var(--acc); }
+  .small { font-size: .9rem; color: var(--mute); }
+  .file { border:1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 12px 0; background: var(--card); }
+  .file h3 { margin: 0 0 4px; font-size: 1rem; word-break: break-all; }
+  .pv { display:flex; gap: 10px; flex-wrap: wrap; margin: 8px 0; }
+  .pv figure { margin:0; flex: 1 1 240px; }
+  .pv figcaption { font-size: .8rem; color: var(--mute); }
+  .pv canvas, .pv img { width: 100%; height: 280px; object-fit: contain; background:#fff; border:1px solid var(--line); border-radius: 8px; }
+  .err { color: var(--acc); } .warn { color: var(--warn); }
+  details { border-top: 1px solid var(--line); padding: 10px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
+  .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
+  progress { width: 100%; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <strong>Procreate → PSD</strong>
+    <nav><a href="../" hreflang="en">EN</a> <a href="../fr/" hreflang="fr">FR</a> <a href="../de/" hreflang="de">DE</a> <a href="../it/" aria-current="page" hreflang="it">IT</a> <a href="../nl/" hreflang="nl">NL</a></nav>
+  </header>
+  <h1>Procreate in PSD, PNG e Krita, senza iPad</h1>
+  <p class="lead">Trascina qui un file .procreate e ottieni un PSD con i livelli a piena risoluzione: nomi dei livelli, gruppi, opacità, metodi di fusione, maschere di ritaglio e maschere di livello. Oppure un PNG o JPG, un file ORA per Krita e GIMP, o ogni livello in un PNG separato. Gratis, senza account, senza filigrana.</p>
+  <div id="drop">
+    <p><strong>Trascina qui i file .procreate</strong></p>
+    <p class="small">oppure</p>
+    <label class="btn">Scegli i file<input id="pick" type="file" accept=".procreate" multiple hidden></label>
+    <p class="small">I tuoi file non lasciano mai il computer: la conversione avviene nel browser.</p>
+  </div>
+  <div id="files"></div>
+  <h2>Come funziona</h2>
+  <ol><li>Sull’iPad, condividi l’opera nel formato «Procreate» (oppure copia il file .procreate da iCloud Drive, Dropbox o Google Drive) sul computer o sul telefono.</li><li>Trascina qui il file. Vedi le dimensioni, i livelli e l’anteprima salvata nel file.</li><li>Scarica ciò che ti serve: PSD per Photoshop, Affinity, Clip Studio Paint o Photopea; ORA per Krita o GIMP; PNG o JPG per stampare e pubblicare; oppure tutti i livelli in PNG.</li></ol>
+  <h2>Domande</h2>
+  <details><summary>Come aprire un file .procreate su PC, Mac o Android?</summary><p>Un file .procreate è un archivio zip con la tela divisa in tasselli compressi: solo Procreate lo legge. Questa pagina lo decodifica nel browser e ti dà file standard: un PSD con livelli che Photoshop, Affinity Photo, Clip Studio Paint, Krita, GIMP e Photopea aprono, oppure un PNG.</p></details>
+  <details><summary>È davvero gratis? C’è un limite di dimensione?</summary><p>Sì, gratis, a piena risoluzione, senza filigrana e senza registrazione. L’unico limite è la memoria del computer: tele molto grandi con molti livelli funzionano meglio in un browser da computer.</p></details>
+  <details><summary>Cosa viene conservato nel PSD?</summary><p>Nomi e ordine dei livelli, gruppi (aperti o chiusi), visibilità, opacità, metodi di fusione, maschere di ritaglio, blocco alfa, maschere di livello e il colore di sfondo come livello a sé. Il profilo colore (per esempio Display P3) è incluso. Non conservato: il testo resta in pixel, le regolazioni già applicate restano applicate. I metodi di fusione di Procreate diventano quelli di Photoshop con lo stesso nome; dove un metodo è calcolato diversamente, l’immagine può cambiare leggermente.</p></details>
+  <details><summary>I miei disegni vengono caricati da qualche parte?</summary><p>No. Tutto avviene nel browser, in JavaScript; nulla viene inviato a un server. Una volta caricata la pagina, la conversione funziona anche offline.</p></details>
+  <details><summary>Quali versioni di Procreate funzionano?</summary><p>I file di Procreate 4 e 5 (vecchi tasselli .chunk) e delle versioni attuali (tasselli LZ4). I file di Procreate Pocket hanno lo stesso formato. Le animazioni di Procreate Dreams (.dreams) non sono supportate.</p></details>
+  <details><summary>Perché la mia immagine è ruotata o specchiata?</summary><p>Non dovrebbe esserlo: il convertitore applica la rotazione e il ribaltamento della tela salvati nel file, così ottieni l’immagine come la vedevi sull’iPad. Se non è così, segnalalo dalla pagina del codice sorgente.</p></details>
+  <details><summary>Posso riconvertire un PSD in Procreate?</summary><p>Procreate importa direttamente i file PSD con i loro livelli: sull’iPad tocca Importa nella galleria e scegli il PSD.</p></details>
+  <footer><p>Gratis e open source. Nessun legame con Savage Interactive; Procreate è un loro marchio. Conoscenza del formato da Silicate (MIT). <a href="https://github.com/ArvtekEarn/procreate-convert">Codice sorgente</a></p></footer>
+</main>
+<script>window.T = {"lang": "it", "path": "it/", "title": "Convertire un file Procreate in PSD – aprire un .procreate su PC, Mac o Android, gratis", "desc": "Converti i file .procreate senza iPad: PSD con livelli per Photoshop, PNG, JPG, OpenRaster per Krita e GIMP, oppure ogni livello in PNG. Gratis, a piena risoluzione, nessun caricamento.", "h1": "Procreate in PSD, PNG e Krita, senza iPad", "lead": "Trascina qui un file .procreate e ottieni un PSD con i livelli a piena risoluzione: nomi dei livelli, gruppi, opacità, metodi di fusione, maschere di ritaglio e maschere di livello. Oppure un PNG o JPG, un file ORA per Krita e GIMP, o ogni livello in un PNG separato. Gratis, senza account, senza filigrana.", "drop": "Trascina qui i file .procreate", "pick": "Scegli i file", "private": "I tuoi file non lasciano mai il computer: la conversione avviene nel browser.", "working": "Conversione…", "hidden": "nascosto", "layers_n": "livelli", "preview": "Anteprima salvata nel file", "layer_list": "Livelli", "layered": "(con livelli)", "layers_zip": "Ogni livello in PNG (ZIP)", "err_bad": "Impossibile leggere questo file. È davvero un file .procreate di Procreate su iPad?", "err_mem": "Memoria insufficiente in questo browser per una tela così grande. Prova un browser da computer (Chrome, Edge, Firefox).", "how_h": "Come funziona", "how_1": "Sull’iPad, condividi l’opera nel formato «Procreate» (oppure copia il file .procreate da iCloud Drive, Dropbox o Google Drive) sul computer o sul telefono.", "how_2": "Trascina qui il file. Vedi le dimensioni, i livelli e l’anteprima salvata nel file.", "how_3": "Scarica ciò che ti serve: PSD per Photoshop, Affinity, Clip Studio Paint o Photopea; ORA per Krita o GIMP; PNG o JPG per stampare e pubblicare; oppure tutti i livelli in PNG.", "faq_h": "Domande", "q1": "Come aprire un file .procreate su PC, Mac o Android?", "a1": "Un file .procreate è un archivio zip con la tela divisa in tasselli compressi: solo Procreate lo legge. Questa pagina lo decodifica nel browser e ti dà file standard: un PSD con livelli che Photoshop, Affinity Photo, Clip Studio Paint, Krita, GIMP e Photopea aprono, oppure un PNG.", "q2": "È davvero gratis? C’è un limite di dimensione?", "a2": "Sì, gratis, a piena risoluzione, senza filigrana e senza registrazione. L’unico limite è la memoria del computer: tele molto grandi con molti livelli funzionano meglio in un browser da computer.", "q3": "Cosa viene conservato nel PSD?", "a3": "Nomi e ordine dei livelli, gruppi (aperti o chiusi), visibilità, opacità, metodi di fusione, maschere di ritaglio, blocco alfa, maschere di livello e il colore di sfondo come livello a sé. Il profilo colore (per esempio Display P3) è incluso. Non conservato: il testo resta in pixel, le regolazioni già applicate restano applicate. I metodi di fusione di Procreate diventano quelli di Photoshop con lo stesso nome; dove un metodo è calcolato diversamente, l’immagine può cambiare leggermente.", "q4": "I miei disegni vengono caricati da qualche parte?", "a4": "No. Tutto avviene nel browser, in JavaScript; nulla viene inviato a un server. Una volta caricata la pagina, la conversione funziona anche offline.", "q5": "Quali versioni di Procreate funzionano?", "a5": "I file di Procreate 4 e 5 (vecchi tasselli .chunk) e delle versioni attuali (tasselli LZ4). I file di Procreate Pocket hanno lo stesso formato. Le animazioni di Procreate Dreams (.dreams) non sono supportate.", "q6": "Perché la mia immagine è ruotata o specchiata?", "a6": "Non dovrebbe esserlo: il convertitore applica la rotazione e il ribaltamento della tela salvati nel file, così ottieni l’immagine come la vedevi sull’iPad. Se non è così, segnalalo dalla pagina del codice sorgente.", "q7": "Posso riconvertire un PSD in Procreate?", "a7": "Procreate importa direttamente i file PSD con i loro livelli: sull’iPad tocca Importa nella galleria e scegli il PSD.", "foot": "Gratis e open source. Nessun legame con Savage Interactive; Procreate è un loro marchio. Conoscenza del formato da Silicate (MIT).", "src": "Codice sorgente", "or": "oppure"};</script>
+<script type="module" src="../app.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Procreate in PSD, PNG e Krita, senza iPad", "url": "https://arvtekearn.github.io/procreate-convert/it/", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "inLanguage": "it", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Converti i file .procreate senza iPad: PSD con livelli per Photoshop, PNG, JPG, OpenRaster per Krita e GIMP, oppure ogni livello in PNG. Gratis, a piena risoluzione, nessun caricamento."}</script>
+</body>
+</html>
