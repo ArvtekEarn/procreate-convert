@@ -36,12 +36,15 @@
   footer { margin-top: 40px; font-size: .85rem; color: var(--mute); }
   .layers { font-size:.85rem; color: var(--mute); max-height: 160px; overflow:auto; margin: 6px 0; }
   progress { width: 100%; }
+  a.brand { color: inherit; text-decoration: none; }
+  nav.guides { line-height: 1.9; }
+  nav.guides a { color: var(--mute); }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <strong>Procreate → PSD</strong>
+    <a class="brand" href="{{root}}{{home_path}}"><strong>Procreate → PSD</strong></a>
     <nav>{{nav}}</nav>
   </header>
   <h1>{{h1}}</h1>
@@ -54,7 +57,7 @@
   </div>
   <div id="files"></div>
   <h2>{{how_h}}</h2>
-  <ol><li>{{how_1}}</li><li>{{how_2}}</li><li>{{how_3}}</li></ol>
+  <ol>{{how_list}}</ol>
   <h2>{{faq_h}}</h2>
   <details><summary>{{q1}}</summary><p>{{a1}}</p></details>
   <details><summary>{{q2}}</summary><p>{{a2}}</p></details>
@@ -63,7 +66,7 @@
   <details><summary>{{q5}}</summary><p>{{a5}}</p></details>
   <details><summary>{{q6}}</summary><p>{{a6}}</p></details>
   <details><summary>{{q7}}</summary><p>{{a7}}</p></details>
-  <footer><p>{{foot}} <a href="{{repo_url}}">{{src}}</a></p></footer>
+  <footer>{{guides}}<p>{{foot}} <a href="{{repo_url}}">{{src}}</a></p></footer>
 </main>
 <script>window.T = {{strings}};</script>
 <script type="module" src="{{root}}app.js"></script>

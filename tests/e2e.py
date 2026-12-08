@@ -57,6 +57,14 @@ with sync_playwright() as p:
         assert diff(png, merged) < 0.5, diff(png, merged)
     pg.goto(f'http://127.0.0.1:{port}/'); assert pg.locator('html').get_attribute('lang') == 'en'
     for l in ('de', 'it', 'nl'): pg.goto(f'http://127.0.0.1:{port}/{l}/'); assert pg.locator('html').get_attribute('lang') == l
+    # a guide page carries the same working converter widget, with its strings in its language
+    pg.goto(f'http://127.0.0.1:{port}/de/procreate-datei-in-photoshop-oeffnen/')
+    assert pg.locator('html').get_attribute('lang') == 'de' and 'Photoshop' in pg.locator('h1').inner_text()
+    pg.set_input_files('#pick', fx[:1]); pg.wait_for_selector('.file button[data-k=psd]')
+    assert 'Ebenen' in pg.locator('.file').first.inner_text()
+    with pg.expect_download() as d: pg.locator('.file button[data-k=psd]').first.click()
+    assert PSDImage.open(d.value.path()).size == (2048, 2048)
+    pg.goto(f'http://127.0.0.1:{port}/'); assert pg.locator('footer nav.guides a').count() >= 9
     br.close()
 assert not errors, errors
 print('e2e ok', len(fx), 'files')
